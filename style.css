@@ -1,0 +1,122 @@
+:root {
+  --bg: #0f4b3f;
+  --card: #114f40;
+  --accent: #d3f0e9;
+  --text: #dbeee8;
+  --button: #e6f7f3;
+  --button-text: #0f4b3f;
+  --line: #b7e3d8;
+  --shadow: 0 8px 24px rgba(2, 20, 14, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background: linear-gradient(180deg, var(--bg), #08382f 120%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: var(--text);
+}
+
+.card {
+  background: linear-gradient(180deg, var(--card), #0e4f3f);
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+  max-width: 700px;
+  width: 90%;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #e9fff8;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--line), transparent);
+  margin-bottom: 18px;
+}
+
+.ai-asks {
+  display: flex;
+  gap: 16px;
+}
+
+.robot {
+  font-size: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  border-radius: 10px;
+  height: fit-content;
+}
+
+.ai-heading {
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+input, select {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 15px;
+}
+
+input::placeholder {
+  color: #c7e9de;
+}
+
+.run-btn {
+  background: var(--button);
+  color: var(--button-text);
+  border: none;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  margin-top: 10px;
+}
+
+.run-btn:hover {
+  opacity: 0.9;
+}
+
+.result {
+  font-weight: 600;
+  color: #e9fff8;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.footer-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.05), transparent);
+  margin-top: 22px;
+}

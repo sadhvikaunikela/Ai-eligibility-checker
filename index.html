@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Eligibility Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1 class="title">AI ELIGIBILITY CHECKER</h1>
+    <div class="divider"></div>
+
+    <div class="ai-asks">
+      <div class="robot">🤖</div>
+      <div>
+        <p class="ai-heading">AI asks:</p>
+        
+        <form id="eligibilityForm">
+          <label>Age:</label>
+          <input type="number" id="age" placeholder="Enter your age" required />
+
+          <label>Occupation:</label>
+          <input type="text" id="occupation" placeholder="Enter your occupation" required />
+
+          <label>Annual Income:</label>
+          <input type="number" id="income" placeholder="Enter your income (₹)" required />
+
+          <label>Caste/Category (optional):</label>
+          <input type="text" id="category" placeholder="General / OBC / SC / ST" />
+
+          <label>Disability Status:</label>
+          <select id="disability">
+            <option value="No">No</option>
+            <option value="Yes">Yes</option>
+          </select>
+
+          <label>Veteran/Family:</label>
+          <select id="veteran">
+            <option value="No">No</option>
+            <option value="Yes">Yes</option>
+          </select>
+
+          <button type="button" class="run-btn" onclick="checkEligibility()">▶️ Run Check</button>
+        </form>
+      </div>
+    </div>
+
+    <p id="result" class="result">→ AI Result: "Eligible for 6 schemes"</p>
+    <div class="footer-line"></div>
+  </div>
+
+  <script>
+    function checkEligibility() {
+      const age = document.getElementById("age").value;
+      const income = document.getElementById("income").value;
+      const result = document.getElementById("result");
+
+      // Simple sample logic for eligibility
+      if (age < 18) {
+        result.textContent = "→ AI Result: Not eligible (below 18 years)";
+      } else if (income < 300000) {
+        result.textContent = "→ AI Result: Eligible for 8 schemes";
+      } else if (income >= 300000 && income <= 600000) {
+        result.textContent = "→ AI Result: Eligible for 5 schemes";
+      } else {
+        result.textContent = "→ AI Result: Eligible for 2 schemes";
+      }
+    }
+  </script>
+  
+</body>
+</html>
